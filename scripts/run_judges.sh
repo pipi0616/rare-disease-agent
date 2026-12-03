@@ -5,6 +5,9 @@
 #
 #   scripts/run_judges.sh JUDGE      anthropic/claude-haiku-5.5 or openai/gpt-6-luna
 #   scripts/run_judges.sh deepseek   deepseek-flash on GPT-6.1's MyGene2 answers
+#   scripts/run_judges.sh v2         all three judges on v2's MyGene2 answers (S2), which are
+#                                    in the supplement store; summarised by
+#                                    scripts/judges_summary.py mygene2-v2+mygene2:agent-v2:llm-direct,gpt-6.1,agent-v1.1
 #
 # Each judge's answers are kept as they come and read back: a run started again asks only
 # what is new. Two judges may run at once; one judge must not run twice at once.
@@ -13,6 +16,18 @@ export RAREDX_MLFLOW_TRACKING_URI="sqlite:///data/mlflow-exam-2026-11.db"
 export MLFLOW_TRACKING_URI="$RAREDX_MLFLOW_TRACKING_URI"
 py=.venv/bin/python
 judge="$1"
+if [ "$judge" = v2 ]; then
+  export RAREDX_MLFLOW_TRACKING_URI="sqlite:///data/mlflow-supplement-2026-12.db"
+  export MLFLOW_TRACKING_URI="$RAREDX_MLFLOW_TRACKING_URI"
+  v2=agent-v2=472c8099ebf7410aa7e605609b8773b5
+  .venv/bin/raredx eval lenient --split mygene2 --budget-usd 0.02 \
+    --out docs/judges/mygene2-v2__deepseek-flash.json --run "$v2"
+  for j in anthropic/claude-haiku-5.5 openai/gpt-6-luna; do
+    $py scripts/judge_others.py --split mygene2 --judge "$j" --budget 0.02 \
+      --out "docs/judges/mygene2-v2__${j#*/}.json" "$v2"
+  done
+  exit
+fi
 if [ "$judge" = deepseek ]; then
   out=docs/judges/mygene2__deepseek-flash.json
   [ -f "$out" ] || cp docs/exam_lenient_mygene2.json "$out"

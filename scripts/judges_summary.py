@@ -3,7 +3,13 @@ each system's first-place and top-five rates by name; the agent against each oth
 (cases only the agent solved : only the other did, two-sided exact sign test); each other
 judge's agreement with deepseek-flash on "named at first place" (share and Cohen's kappa,
 over every case and system judged by both); and the majority of the three judges (named at
-first place, or in the top five, by at least two). No model calls."""
+first place, or in the top five, by at least two). No model calls.
+
+  scripts/judges_summary.py                       the three tests
+  scripts/judges_summary.py mygene2-v2+mygene2:agent-v2:llm-direct,gpt-6.1,agent-v1.1
+                                                  and v2 on MyGene2 (S2), its judgments
+                                                  (docs/judges/mygene2-v2__*.json) joined by
+                                                  case to the other systems' on MyGene2"""
 
 import json
 import sys
@@ -27,6 +33,17 @@ def load(split: str, judge: str) -> dict[str, dict]:
     return {r["case_id"]: r for r in json.loads(path.read_text())}
 
 
+def load_joined(split: str, base: str | None, judge: str) -> dict[str, dict]:
+    """One judge's judgments of a test; with a base, joined by case to the base's."""
+    rows = load(split, judge)
+    if base is None:
+        return rows
+    joined = load(base, judge)
+    if set(joined) != set(rows):
+        raise SystemExit(f"{split} and {base} judged by {judge} cover different cases")
+    return {c: {**joined[c], **rows[c]} for c in rows}
+
+
 def sign_p(a: int, b: int) -> float:
     n = a + b
     if n == 0:
@@ -47,14 +64,23 @@ def hit(rank, k: int) -> bool:
 
 
 def main(extra: list[str]) -> None:
-    tests = dict(TESTS)
-    for item in extra:  # SPLIT:AGENT:OTHER,OTHER — e.g. v2 on MyGene2 (S2)
-        split, agent, others = item.split(":")
-        tests[f"{split}"] = (agent, others.split(","))
-    for split, (agent, others) in tests.items():
-        rows = {j: load(split, j) for j in JUDGES}
+    tests: dict[str, tuple[str | None, str, list[str]]] = {
+        split: (None, agent, others) for split, (agent, others) in TESTS.items()
+    }
+    for item in extra:  # SPLIT[+BASE]:AGENT:OTHER,OTHER — e.g. v2 on MyGene2 (S2)
+        name, agent, others = item.split(":")
+        split, _, base = name.partition("+")
+        tests[split] = (base or None, agent, others.split(","))
+    for split, (base, agent, others) in tests.items():
+        rows = {j: load_joined(split, base, j) for j in JUDGES}
         cases = sorted(rows["deepseek-flash"])
         systems = [agent, *others]
+        for j in JUDGES:  # every judge judged every case of every system
+            if sorted(rows[j]) != cases:
+                raise SystemExit(f"{split}: {j} judged other cases than deepseek-flash")
+            missing = [s for s in systems for c in cases if s not in rows[j][c]]
+            if missing:
+                raise SystemExit(f"{split}: {j} has no judgment for {sorted(set(missing))}")
         print(f"\n== {split} ({len(cases)} cases)")
         votes = {}
         for j in (*JUDGES, "majority"):
@@ -69,8 +95,6 @@ def main(extra: list[str]) -> None:
 
             line = []
             for s in systems:
-                if any(s not in rows[x][cases[0]] for x in (JUDGES if j == "majority" else (j,))):
-                    continue
                 t1 = sum(r(c, s, 1) for c in cases)
                 t5 = sum(r(c, s, 5) for c in cases)
                 line.append(f"{s} {100 * t1 / len(cases):.1f}%/{100 * t5 / len(cases):.1f}%")

@@ -4,7 +4,7 @@ title: "Multimedia Appendix 3. Use of generative AI in this work"
 
 ## Tool
 
-Claude (Anthropic), used through the Claude Code command-line assistant with its default settings, in interactive sessions between October and November 2026. The models were Claude Fable 5.1, Claude Fable 5.2 and Claude Opus 5.5, as recorded in the commit trailers of the project repository.
+Claude (Anthropic), used through the Claude Code command-line assistant with its default settings, in interactive sessions between October and December 2026. The models were Claude Fable 5.1, Claude Fable 5.2 and Claude Opus 5.5, as recorded in the commit trailers of the project repository.
 
 ## What it was used for
 

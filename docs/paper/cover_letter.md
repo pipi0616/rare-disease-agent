@@ -1,10 +1,10 @@
 [Date]
 
-To the Editor, Briefings in Bioinformatics
+To the Editor
 
 Dear Editor,
 
-We submit for your consideration, as a Problem Solving Protocol, the manuscript **"Source-paper masking and prespecified external tests of a low-cost tool-using agent for rare-disease diagnosis"**.
+We submit for your consideration the manuscript **"Masking case sources and testing on external patients: a prespecified evaluation of a tool-using large language model agent for rare disease diagnosis"**.
 
 Language-model agents are now reported to name a rare disease from a patient's phenotype with striking accuracy. Three things make such reports hard to read: the public test cases are case reports that phenotype knowledge bases were curated from; a model may have memorised a public benchmark; and published cases are not patients as a clinic or a laboratory records them. Our manuscript measures one such agent with these three in view, and reports what the measurement shows, with analyses that locate where the agent's lead comes from.
 
@@ -14,7 +14,7 @@ What we believe is useful to your readers:
 
 2. **External tests catch what held-out tests miss.** The agent's first version passed its held-out test from the development source and then lost to its own model on a clinic's and a registry's patients; its traces showed a ranking blind to prevalence, which the held-out cases had hidden. Every prespecified test followed a plan committed to the project's repository before its first run; of twelve prespecified primary claims, nine held and three failed, and all are reported.
 
-3. **Three prespecified tests of the revised agent on cases never used in its development.** Scored by identifier, on 146 MyGene2 patients the agent ranked the confirmed disease first in 52.1% against 7.5% for its own model asked directly; on 577 CADA cases, 23.6% against 14.7%; on 240 case reports published after the model's training cutoff, 19.6% against 8.8% — also when counted by disease, and ahead of its tools alone on each set. We show what the lead is made of: judged by disease name by three judges from three providers it holds on both patient sets; on the case reports roughly half to two thirds of it is retrieving the correct knowledge-base entry. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly.
+3. **Three prespecified tests of the revised agent on cases never used in its development.** Scored by identifier, on 146 MyGene2 patients the agent ranked the confirmed disease first in 52.1% against 7.5% for its own model asked directly; on 577 CADA cases, 23.6% against 14.7%; on 240 case reports published after the model's training cutoff, 19.6% against 8.8% — also when counted by disease, and ahead of its tools alone on each set. We show what the lead is made of: judged by disease name by three judges from three providers (two added after the tests) it holds on both patient sets; on the case reports roughly half to two thirds of it is retrieving the correct knowledge-base entry. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly.
 
 The agent itself is deliberately plain — one inexpensive general-purpose model, a handful of tools over pinned public knowledge, about one US cent per case. All code, frozen case lists, plans with their commit history and the per-case outcomes will be public in the project repository on submission. Only public, de-identified data were used.
 

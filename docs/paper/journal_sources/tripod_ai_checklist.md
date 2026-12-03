@@ -48,7 +48,7 @@ Completed TRIPOD+AI checklist (Collins GS, Moons KGM, Dhiman P, et al. BMJ 2024;
 | Model specification | 22 | Details of the full model to allow predictions in new individuals | Code, prompts and tool definitions in the project repository and {S}, S4; the agent calls the publicly available `deepseek-flash` API. |
 | Model performance | 23a | Performance estimates with confidence intervals, including subgroups | Results; tables and figures; CADA by cohort; by number of findings ({S}, S10); a repeat run and other judges ({S}, S13). |
 | | 23b | Heterogeneity across clusters | CADA by source cohort (descriptive). |
-| Model updating | 24 | Results of model updating | Results, Prespecified tests of the revised agent. |
+| Model updating | 24 | Results of model updating | Results, Two revisions led their own model in all three prespecified tests. |
 | Interpretation | 25 | Overall interpretation | Discussion. |
 | Limitations | 26 | Limitations | Discussion, Limitations. |
 | Usability | 27a | Handling of poor-quality or unavailable input data | The agent answers from whatever findings are given; sparse records (CADA, median five findings) are discussed in Results. |

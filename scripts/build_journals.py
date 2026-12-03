@@ -114,6 +114,7 @@ HEADINGS = {
     "2.4 The agent": "The Agent",
     "2.5 Comparators": "Comparators",
     "2.6 Plans and records": "Plans and Records",
+    "2.7 Analyses added after the tests": "Analyses Added After the Tests",
     "3. Results": "Results",
 }
 RESULT_HEADINGS = {
@@ -128,6 +129,7 @@ CROSS_REFS = {
     "Section 2.4": "the Agent section",
     "Section 2.5": "the Comparators section",
     "Section 2.6": "the Plans and Records section",
+    "Section 2.7": "the section on analyses added after the tests",
     "Section 3.4": "the Results section on the three prespecified tests",
 }
 SPELLING = {
@@ -165,7 +167,7 @@ FIRST_USE = {  # expanded where the body first uses them
 }
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 EXTRA_REFERENCES = [  # cited only in the JMIR end matter
-    "rare-disease-agent: code, plans and per-case outcomes. GitHub. Accessed November 23, 2026. https://github.com/pipi0616/rare-disease-agent",
+    "rare-disease-agent: code, plans and per-case outcomes. GitHub. Accessed December 3, 2026. https://github.com/pipi0616/rare-disease-agent",
     "Luo W, Phung D, Tran T, et al. Guidelines for developing and reporting machine learning predictive models in biomedical research: a multidisciplinary view. J Med Internet Res. 2016;18(12):e323. doi:10.2196/jmir.5870",
 ]
 FIGURES = [
@@ -351,13 +353,13 @@ def restructure(body: str) -> str:
         "## Discussion\n\n### Principal Results\n\n"
         + opening
         + "\n\n"
-        + pick("The gain holds")
+        + pick("On patients the gain holds")
         + "\n\n"
         + pick("Tools and model")
         + "\n\n"
         + pick("The agent's identifiers")
         + "\n\n"
-        + pick("The case reports rule out")
+        + pick("The case reports guard against")
         + "\n\n"
         + "### Comparison With Prior Work\n\n"
         + pick("Benchmark leakage")
@@ -566,7 +568,7 @@ What we believe is useful to your readers:
 
 1. **The size of the leak, for everything an agent reads.** Hiding each test case's own source paper from everything the agent's tools read, similar patients included, halves the first-place accuracy of LIRICAL, a published and maintained tool, on 840 held-out published cases (63.2% to 30.1%), a fall of the size a recent preprint reported for the same tool on another sample of the same corpus.
 2. **External tests catch what held-out tests miss.** The agent's first version passed its held-out test and then lost to its own model on a clinic's and a registry's patients; its traces showed a ranking blind to prevalence. Of 12 prespecified primary claims, 9 held and 3 failed, and all are reported.
-3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about US $0.01 per case. Judged by disease name by 3 judges from 3 providers, the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
+3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about US $0.01 per case. Judged by disease name by 3 judges from 3 providers (2 added after the tests), the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
 
 The manuscript is original, has not been published, and is not under consideration elsewhere; it has not been posted as a preprint. It does not overlap with other published or submitted work by the authors. All authors have approved the manuscript and meet the criteria for authorship. Only public, deidentified data were used; the study involved no human participants and was not submitted for ethics review.
 
@@ -684,7 +686,7 @@ def checklist(j: dict[str, str]) -> str:
 8. **伦理**：写的是"只用公开、去标识的数据，没有申请伦理审查"。如果两家医院的作者单位要求出具豁免说明，告诉我。
 9. **投稿信里的两句声明**："没有发过预印本""和作者已发表或在投的其他论文没有重叠"（HEARS-LM 是另一个题目）。不对就告诉我。
 
-10. **报告清单（JMIR AI 尤其相关）**：附件 2 填的是 Luo 等 2016 年的机器学习预测模型报告规范。JMIR AI 的须知推荐的是另一份：Klement 和 El Emam 2023 年的《Consolidated Reporting Guidelines for Prognostic and Diagnostic Machine Learning Modeling Studies》（JMIR 2023;25:e48763），它的清单在那篇文章的附件文件里，需要下载。你同意的话，我下载下来按它补填一份。
+10. **报告清单（被拒后转投 JMIR AI 时尤其相关）**：附件 2 填的是 Luo 等 2016 年的机器学习预测模型报告规范。JMIR AI 的须知推荐的是另一份：Klement 和 El Emam 2023 年的《Consolidated Reporting Guidelines for Prognostic and Diagnostic Machine Learning Modeling Studies》（JMIR 2023;25:e48763），它的清单在那篇文章的附件文件里，需要下载。你同意的话，我下载下来按它补填一份。
 
 ## 二、投稿前必须完成的
 
@@ -704,7 +706,7 @@ def checklist(j: dict[str, str]) -> str:
 ## 四、已知的限制（审稿人可能会问）
 
 - 影响因子来自 JMIR Publications 2026 年 6 月 18 日的官方公告（JCR 2026）。
-- 正文约 4,550 词；JMIR 原创论文没有查到硬性字数上限。
+- 正文约 5,600 词；JMIR 原创论文没有查到硬性字数上限。
 """
 
 
@@ -859,7 +861,7 @@ def ai_use_paragraph(fmt: dict[str, Any]) -> str:
     if fmt["key"] == "joms":
         return (
             "An AI assistant (Claude, Anthropic: Claude Fable 5.1 and 5.2 and Claude Opus 5.5, used through the "
-            "Claude Code command-line tool with default settings between October and November 2026) wrote most of "
+            "Claude Code command-line tool with default settings between October and December 2026) wrote most of "
             "the software, ran the analyses and drafted the plans and the text under the authors' direction; "
             "separate sessions checked the manuscript's numbers against the per-case outcome files by script. "
             "It worked interactively rather than from fixed prompts; the authors approved each plan before its "
@@ -867,7 +869,7 @@ def ai_use_paragraph(fmt: dict[str, Any]) -> str:
         )
     return (
         "An AI assistant (Claude Fable 5.1 and 5.2 and Claude Opus 5.5, Anthropic, via Claude Code, "
-        "October–November 2026) wrote most of the software, ran "
+        "October–December 2026) wrote most of the software, ran "
         "the analyses and drafted the text under the authors' direction; the authors approved each plan and "
         f"reviewed all output ({ref})."
     )
@@ -1461,7 +1463,7 @@ def cover_letter_other(fmt: dict[str, Any], facts: dict[str, Any]) -> str:
         )
         fee = (
             "The study does not deploy the agent; it shows what evidence a health system should ask for before "
-            "deploying one. The agent costs about one US cent and a median of 17 seconds per case on pinned public "
+            "deploying one. The agent costs about one US cent and about 17 seconds per case on pinned public "
             "knowledge and records the evidence behind each candidate, so the same protocol can be applied to any "
             "comparable system. We do not request open access publication at this stage."
         )
@@ -1499,7 +1501,7 @@ What we believe is useful to your readers:
 
 1. **The size of the leak, for everything an agent reads.** Hiding each test case's own source paper from everything the agent's tools read, similar patients included, halves the first-place accuracy of LIRICAL, a published and maintained tool, on 840 held-out published cases (63.2% to 30.1%), a fall of the size a recent preprint reported for the same tool on another sample of the same corpus.
 2. **External tests catch what held-out tests miss.** The agent's first version passed its held-out test and then lost to its own model on a clinic's and a registry's patients; its traces showed a ranking blind to prevalence. Of twelve prespecified primary claims, nine held and three failed, and all are reported.
-3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about one US cent per case. Judged by disease name by three judges from three providers, the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
+3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about one US cent per case. Judged by disease name by three judges from three providers (two added after the tests), the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
 
 The manuscript is original, has not been published, and is not under consideration elsewhere; it has not been posted as a preprint. It does not overlap with other published or submitted work by the authors. All authors have approved the manuscript and meet the criteria for authorship. Only public, de-identified data were used; the study involved no human participants and was not submitted for ethics review.
 
@@ -1581,7 +1583,7 @@ def checklist_other(fmt: dict[str, Any], facts: dict[str, Any]) -> str:
 
 ## 二、这本期刊的特别要求（已按要求做了）
 
-- 正文是压缩版（比 JMIR 那份短约 600 词）：删的是重复的话和次要细节，没有删任何预先登记的结论；被删的细节都在 Online Resource 1 或 JMIR 版里。
+- 正文是压缩版（比 JMIR 那份短约 1,600 词）：删的是重复的话和次要细节，没有删任何预先登记的结论；被删的细节都在 Online Resource 1 或 JMIR 版里。
 - 报告规范：期刊要求上传对应的清单，临床预测模型用 TRIPOD+AI。已填好，作为 Online Resource 2（ESM_2.pdf）。
 - AI 使用：期刊要求在 Methods 写清工具、版本、日期、使用方式、提示词（或代表性提示词）、设置和人工核查。Methods 的 "Use of generative AI" 写了工具、模型版本（Claude Fable 5.1/5.2、Claude Opus 5.5，取自提交记录署名）、日期、使用方式（Claude Code 命令行、默认设置）和人工核查；三条代表性指令（中文原话的英译转述）在 Online Resource 3。
 - 补充材料用 PDF，文件名 ESM_1/2/3，每个文件开头有文章标题、期刊名、作者和通讯作者信息（期刊要求）。
@@ -1610,7 +1612,7 @@ def checklist_other(fmt: dict[str, Any], facts: dict[str, Any]) -> str:
 
 ## 二、这本期刊的特别要求（已按要求做了）
 
-- 正文是大幅压缩版（{facts["main_words"]} 词，JMIR 版约 4,550 词）：删的是重复的话、次要分析和部分细节，**没有删任何预先登记的结论**（12 条主要结论 9 条成立、3 条不成立，全部还在）；删掉的次要结果都在补充材料或 JMIR 版里。
+- 正文是大幅压缩版（{facts["main_words"]} 词，JMIR 版约 5,600 词）：删的是重复的话、次要分析和部分细节，**没有删任何预先登记的结论**（12 条主要结论 9 条成立、3 条不成立，全部还在）；删掉的次要结果都在补充材料或 JMIR 版里。
 - 正文只放 5 个图表：表 1（数据集）、图 1（方法示意）、图 2（遮蔽的影响）、图 3（agent 对比自己的模型）、表 2（三项预先登记测试）。其余 3 图 3 表移到补充材料 1 的 S14，正文里称为 online supplemental figure/table A–C。
 - 摘要后加了 BMJ 要求的 "Key messages" 三问。
 - Methods 里加了 BMJ 要求的 "Patient and public involvement"。

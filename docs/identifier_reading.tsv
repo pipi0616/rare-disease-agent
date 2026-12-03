@@ -1,0 +1,193 @@
+disease_id	disease_name	knowledge_name	rule	reading	note
+OMIM:101000	NF2-related schwannomatosis	Neurofibromatosis, type II	agrees	same	
+OMIM:103780	Alcohol use disorder (chronic alcohol-related multisystem disease)	Alcohol dependence	unclear	same	
+OMIM:103900	Primary aldosteronism, familial, type I (glucocorticoid-remediable aldosteronism)	Aldosteronism, glucocorticoid-remediable	agrees	same	
+OMIM:104300	Amyoplasia congenita	Alzheimer disease	unclear	another	
+OMIM:105650	Fetal alcohol syndrome	Diamond-Blackfan anemia 1	other	another	
+OMIM:106260	Ankyloblepharon-ectodermal defects-cleft lip/palate syndrome	Hay-Wells syndrome	agrees	same	
+OMIM:107970	Arrhythmogenic right ventricular cardiomyopathy	Arrhythmogenic right ventricular dysplasia 1	agrees	same	
+OMIM:109650	Behçet disease	Behcet syndrome	agrees	same	
+OMIM:114300	Gordon syndrome	Arthrogryposis, distal, type 3	agrees	same	
+OMIM:114300	Gordon syndrome (distal arthrogryposis type 3)	Arthrogryposis, distal, type 3	agrees	same	
+OMIM:120330	Renal coloboma syndrome	Papillorenal syndrome	agrees	same	
+OMIM:121050	Congenital contractural arachnodactyly (Beals syndrome, FBN2)	Contractural arachnodactyly, congenital	agrees	same	
+OMIM:124900	Nonsyndromic hearing loss, autosomal dominant (DFNA)	Deafness, autosomal dominant 1	agrees	same	
+OMIM:125490	Dentinogenesis imperfecta, Shields type II	Dentinogenesis imperfecta 1	agrees	same	
+OMIM:127300	SHOX deficiency disorders (Léri-Weill dyschondrosteosis)	Leri-Weill dyschondrosteosis	agrees	same	
+OMIM:128100	DYT-TOR1A (early-onset primary torsion dystonia)	Dystonia 1, torsion, autosomal dominant	agrees	same	
+OMIM:128200	Paroxysmal kinesigenic dyskinesia	Episodic kinesigenic dyskinesia 1	agrees	same	
+OMIM:128230	Dopa-responsive dystonia	Dystonia, DOPA-responsive, with or without hyperphenylalaninemia	agrees	same	
+OMIM:130000	Classical Ehlers-Danlos syndrome	Ehlers-danlos syndrome, type I	agrees	same	
+OMIM:130000	Ehlers-Danlos syndrome, classic type, 1 (COL5A1)	Ehlers-danlos syndrome, type I	agrees	same	
+OMIM:133020	Erythromelalgia	Erythermalgia, primary	agrees	same	
+OMIM:135290	Desmoid tumor	Desmoid disease, hereditary	agrees	same	
+OMIM:135400	Gingival fibromatosis with hypertrichosis	Hypertrichosis terminalis, generalized, with or without gingival hyperplasia	unclear	same	
+OMIM:139393	Guillain-Barré syndrome	Neuropathy, inflammatory demyelinating	unclear	same	
+OMIM:141300	Progressive hemifacial atrophy (Parry-Romberg syndrome)	Hemifacial atrophy, progressive	agrees	same	
+OMIM:151100	Noonan syndrome with multiple lentigines	Leopard syndrome 1	agrees	same	
+OMIM:151400	B-cell chronic lymphocytic leukemia (OMIM:151400)	Leukemia, chronic lymphocytic	agrees	same	
+OMIM:154400	Nager syndrome	Acrofacial dysostosis 1, Nager type	agrees	same	
+OMIM:154800	Systemic mastocytosis	Mastocytosis, cutaneous	agrees	same	
+OMIM:155100	MYH9-related disease	Macrothrombocytopenia and granulocyte inclusions with or without nephritis or sensorineural hearing loss	agrees	same	
+OMIM:155100	MYH9-related disorder (macrothrombocytopenia with leukocyte inclusions)	Macrothrombocytopenia and granulocyte inclusions with or without nephritis or sensorineural hearing loss	agrees	same	
+OMIM:156200	Intellectual disability, autosomal dominant 1	Intellectual developmental disorder, autosomal dominant 1	agrees	same	
+OMIM:158350	Lhermitte-Duclos disease (Cowden syndrome)	Cowden syndrome 1	agrees	same	
+OMIM:158350	PTEN hamartoma tumor syndrome	Cowden syndrome 1	unclear	same	
+OMIM:158810	Collagen VI-related myopathy (Bethlem myopathy)	Bethlem myopathy 1A	agrees	same	
+OMIM:160900	Dermatomyositis	Myotonic dystrophy 1	other	another	
+OMIM:171400	Multiple endocrine neoplasia type 2A	Multiple endocrine neoplasia IIA	agrees	same	
+OMIM:173900	Autosomal dominant polycystic kidney disease	Polycystic kidneys	agrees	same	
+OMIM:173900	Polycystic kidney disease 1 (PKD1, ADPKD)	Polycystic kidneys	agrees	same	
+OMIM:173900	Polycystic kidney disease, autosomal dominant	Polycystic kidneys	agrees	same	
+OMIM:181750	Scleroderma (Systemic Sclerosis)	Scleroderma, familial progressive	agrees	same	
+OMIM:181750	Systemic sclerosis	Scleroderma, familial progressive	agrees	same	
+OMIM:182212	Shprintzen-Goldberg syndrome	Shprintzen-Goldberg craniosynostosis syndrome	agrees	same	
+OMIM:182280	Small cell lung cancer (SCLC)	Small cell cancer of the lung	agrees	same	
+OMIM:182601	Hereditary spastic paraplegia 4	Spastic paraplegia 4, autosomal dominant	agrees	same	
+OMIM:182900	Hereditary spherocytosis	Spherocytosis, type 1	agrees	same	
+OMIM:187360	Giant cell arteritis	Temporal arteritis	agrees	same	
+OMIM:187950	Essential thrombocythemia	Thrombocythemia 1	other	same	
+OMIM:188030	Immune thrombocytopenia (autoimmune thrombocytopenic purpura)	Thrombocytopenic purpura, autoimmune	agrees	same	
+OMIM:188030	Immune thrombocytopenic purpura	Thrombocytopenic purpura, autoimmune	agrees	same	
+OMIM:188400	22q11.2 deletion syndrome	Digeorge syndrome	agrees	same	
+OMIM:192315	Retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations (RVCL-S, TREX1)	Vasculopathy, retinal, with cerebral leukodystrophy	agrees	same	
+OMIM:192430	22q11.2 deletion syndrome	Velocardiofacial syndrome	agrees	same	
+OMIM:193300	Von Hippel-Lindau disease	von Hippel-Lindau syndrome	agrees	same	
+OMIM:193300	von Hippel-Lindau disease	von Hippel-Lindau syndrome	agrees	same	
+OMIM:193700	Freeman-Sheldon syndrome	Arthrogryposis, distal, type 2A (Freeman-Sheldon)	agrees	same	
+OMIM:202400	Congenital afibrinogenemia	Afibrinogenemia, congenitalhypofibrinogenemia, congenital, included	agrees	same	
+OMIM:208500	Asphyxiating thoracic dystrophy (Jeune syndrome)	Short-Rib thoracic dysplasia 1 with or without polydactyly	agrees	same	
+OMIM:213300	Joubert syndrome with or without situs inversus	Joubert syndrome 1	agrees	same	
+OMIM:214700	Congenital chloride diarrhea	Diarrhea 1, secretory chloride, congenital	agrees	same	
+OMIM:220200	Dandy-Walker malformation	Dandy-Walker syndrome	agrees	same	
+OMIM:226400	Epidermodysplasia verruciformis	Epidermodysplasia verruciformis, susceptibility to, 1	other	same	
+OMIM:227260	Setleis syndrome	Focal facial dermal dysplasia 3, Setleis type	agrees	same	
+OMIM:231550	Triple A syndrome	Achalasia-Addisonianism-Alacrima syndrome	agrees	same	
+OMIM:231680	Glutaric acidemia type II	Multiple acyl-CoA dehydrogenation deficiency	agrees	same	
+OMIM:232300	Pompe disease	Glycogen storage disease II	agrees	same	
+OMIM:232300	Pompe disease (Glycogen storage disease type II)	Glycogen storage disease II	agrees	same	
+OMIM:235200	Hereditary hemochromatosis	Hemochromatosis, type 1	other	same	
+OMIM:236250	Homocystinuria due to MTHFR deficiency	Homocystinuria due to deficiency of n(5,10)-methylenetetrahydrofolatereductase activity	agrees	same	
+OMIM:236670	Walker-Warburg syndrome	Muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A, 1	agrees	same	
+OMIM:242300	Lamellar ichthyosis	Ichthyosis, congenital, autosomal recessive 1	other	same	
+OMIM:242900	Schimke immuno-osseous dysplasia	Immunoosseous dysplasia, Schimke type	agrees	same	
+OMIM:243150	Multiple intestinal atresia	Gastrointestinal defects and immunodeficiency syndrome	agrees	same	
+OMIM:250951	3-methylglutaconic aciduria, type IV (unclassified 3-MGA)	3-@methylglutaconic aciduria, type IV	unclear	same	
+OMIM:251120	Mitochondrial DNA depletion syndrome, encephalomyopathic form with methylmalonic aciduria	Methylmalonyl-Coa epimerase deficiency	other	another	
+OMIM:251200	Microcephaly primary hereditary 1	Microcephaly, primary autosomal recessive, 1	unclear	same	
+OMIM:251200	Microcephaly primary hereditary 1 (MCPH1)	Microcephaly, primary autosomal recessive, 1	unclear	same	
+OMIM:253000	Mucopolysaccharidosis type IVA (Morquio A syndrome)	Mucopolysaccharidosis IVA	agrees	same	
+OMIM:253000	Mucopolysaccharidosis, MPS-IV-A (Morquio syndrome A)	Mucopolysaccharidosis IVA	agrees	same	
+OMIM:253220	Mucopolysaccharidosis type VII (Sly syndrome)	Mucopolysaccharidosis VII	agrees	same	
+OMIM:253220	Mucopolysaccharidosis type VII (Sly syndrome, GUSB)	Mucopolysaccharidosis VII	agrees	same	
+OMIM:253260	Biotinidase deficiency (late-onset multiple carboxylase deficiency)	Biotinidase deficiencymultiple carboxylase deficiency, late-onset	agrees	same	
+OMIM:254770	Juvenile myoclonic epilepsy	Myoclonic epilepsy, juvenile, susceptibility to, 1	agrees	same	
+OMIM:254800	Progressive myoclonic epilepsy 1, Unverricht-Lundborg disease	Epilepsy, progressive myoclonic 1A (Unverricht and Lundborg)	agrees	same	
+OMIM:254800	Progressive myoclonic epilepsy type 1 (Unverricht-Lundborg disease)	Epilepsy, progressive myoclonic 1A (Unverricht and Lundborg)	agrees	same	
+OMIM:254800	Unverricht-Lundborg disease	Epilepsy, progressive myoclonic 1A (Unverricht and Lundborg)	agrees	same	
+OMIM:256030	Nemaline myopathy 2	Nemaline myopathy 2, autosomal recessive	agrees	same	
+OMIM:256300	NPHS1-related congenital nephrotic syndrome	Nephrotic syndrome, type 1	unclear	same	
+OMIM:256550	Sialidosis type 1	Neuraminidase deficiency	other	same	
+OMIM:258870	Gyrate atrophy of choroid and retina (ornithine aminotransferase deficiency)	Gyrate atrophy of choroid and retina with or without ornithinemia	agrees	same	
+OMIM:260350	Pancreatic adenocarcinoma	Pancreatic cancer	unclear	same	
+OMIM:261100	Imerslund-Gräsbeck syndrome	Megaloblastic anemia 1	agrees	same	
+OMIM:261800	Pierre Robin sequence with facial and digital anomalies	Pierre Robin syndrome	other	another	the written name is Chitayat-Meunier-Hodgkinson syndrome, a different entry
+OMIM:263750	Miller syndrome	Postaxial acrofacial dysostosis	agrees	same	
+OMIM:265000	Multiple pterygium syndrome, Escobar variant	Escobar syndrome	agrees	same	
+OMIM:268305	Richieri-Costa-Pereira syndrome	Robin sequence with cleft mandible and limb anomalies	agrees	same	
+OMIM:268310	Robinow syndrome, autosomal recessive (ROR2)	Robinow syndrome, autosomal recessive	other	same	
+OMIM:271665	Spondyloepimetaphyseal dysplasia, short limb-hand type (DDR2)	Spondylometaepiphyseal dysplasia, short Limb-Hand type	unclear	same	
+OMIM:300260	MECP2 duplication syndrome	Intellectual developmental disorder, X-linked syndromic, Lubs type	agrees	same	
+OMIM:300263	X-linked intellectual disability, Siderius type	Intellectual developmental disorder, X-linked syndromic, Siderius type	agrees	same	
+OMIM:300957	Legionnaires' disease	Intellectual developmental disorder, X-linked syndromic, Kumar type	other	another	
+OMIM:300998	Pneumocystis pneumonia	Intellectual developmental disorder, X-linked syndromic 35	other	another	
+OMIM:300998	Staphylococcal scalded skin syndrome	Intellectual developmental disorder, X-linked syndromic 35	unclear	another	
+OMIM:304110	Craniofrontonasal dysplasia	Craniofrontonasal syndrome	agrees	same	
+OMIM:307000	L1 syndrome	Hydrocephalus due to congenital stenosis of aqueduct of sylvius	agrees	same	
+OMIM:307000	X-linked hydrocephalus with stenosis of the aqueduct of Sylvius (L1 syndrome)	Hydrocephalus due to congenital stenosis of aqueduct of sylvius	agrees	same	
+OMIM:308350	West syndrome	Developmental and epileptic encephalopathy 1	agrees	same	
+OMIM:308700	Kallmann syndrome 1	Hypogonadotropic hypogonadism 1 with or without anosmia	agrees	same	
+OMIM:308700	Kallmann syndrome with heart disease (Kallmann syndrome 1)	Hypogonadotropic hypogonadism 1 with or without anosmia	agrees	same	
+OMIM:309900	Mucopolysaccharidosis type II (Hunter syndrome)	Mucopolysaccharidosis, type II	agrees	same	
+OMIM:309900	Mucopolysaccharidosis, MPS-II	Mucopolysaccharidosis, type II	other	same	
+OMIM:311360	Premature ovarian insufficiency, X-linked	Premature ovarian failure 1	unclear	same	
+OMIM:311360	Premature ovarian insufficiency, X-linked 1	Premature ovarian failure 1	unclear	same	
+OMIM:312170	Primary pyruvate dehydrogenase complex deficiency	Pyruvate dehydrogenase E1-alpha deficiency	agrees	same	
+OMIM:313850	Pentalogy of Cantrell	Thoracoabdominal syndrome	agrees	same	
+OMIM:540000	MELAS syndrome	Mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes	agrees	same	
+OMIM:600131	Childhood absence epilepsy	Epilepsy, childhood absence, susceptibility to, 1	other	same	
+OMIM:600142	Subarachnoid hemorrhage	Autosomal recessive cerebral arteriopathy with subcortical infarcts and leukoencephalopathy (CARASIL)	unclear	another	
+OMIM:600176	Pachygyria with mental retardation, seizures, and dysmorphic features	Pachygyria with impaired intellectual development, seizures, and arachnoid cysts	unclear	same	
+OMIM:600195	Cutaneomucosal venous malformation	Venous malformations, multiple cutaneous and mucosal	agrees	same	
+OMIM:600195	Cutaneous and mucosal venous malformation	Venous malformations, multiple cutaneous and mucosal	agrees	same	
+OMIM:600802	Severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive	Scid, autosomal recessive, T-Negative/b-Positive type	other	another	named immunophenotype (B-negative) differs from the entry (B-positive)
+OMIM:600807	IgA vasculitis (Henoch-Schönlein purpura)	Asthma, susceptibility to	unclear	another	
+OMIM:601277	Autosomal recessive congenital ichthyosis 4B (lamellar ichthyosis)	Ichthyosis, congenital, autosomal recessive 4A	agrees	another	subtype differs (4B written, 4A in the entry)
+OMIM:601331	Multicystic dysplastic kidney	Renal dysplasia, cystic, susceptibility to	other	same	broader entry (cystic renal dysplasia); counted as the same
+OMIM:601462	Congenital myasthenic syndrome 1A (CHRNA1-related)	Myasthenic syndrome, congenital, 1A, slow-channel	agrees	same	
+OMIM:601462	Congenital myasthenic syndrome 1A (CHRNE-related)	Myasthenic syndrome, congenital, 1A, slow-channel	agrees	same	
+OMIM:601680	Sheldon-Hall syndrome	Arthrogryposis, distal, type 2B	agrees	same	
+OMIM:602501	Megalencephaly-capillary malformation syndrome	Megalencephaly-capillary malformation-polymicrogyria syndrome, somatic	agrees	same	
+OMIM:603736	KAT6B-related disorder (Say-Barber-Biesecker-Young-Simpson syndrome / genitopatellar syndrome)	Ohdo syndrome, Say-Barber-Biesecker-Young-Simpson variant	agrees	same	
+OMIM:604233	Genetic epilepsy with febrile seizures plus, type 1 (GEFS+)	Generalized epilepsy with febrile seizures plus, type 1	agrees	same	
+OMIM:604320	Spinal muscular atrophy with respiratory distress type 1	Spinal muscular atrophy, distal, autosomal recessive, 1	agrees	same	
+OMIM:604320	Spinal muscular atrophy with respiratory distress type 1 (SMARD1, IGHMBP2)	Spinal muscular atrophy, distal, autosomal recessive, 1	agrees	same	
+OMIM:604360	Hereditary spastic paraplegia 11	Spastic paraplegia 11, autosomal recessive	agrees	same	
+OMIM:604370	Hereditary breast and ovarian cancer syndrome	Breast-Ovarian cancer, familial, susceptibility to, 1	agrees	same	
+OMIM:604772	Catecholaminergic polymorphic ventricular tachycardia 1	Ventricular tachycardia, catecholaminergic polymorphic, 1, with or without atrial dysfunction and/or dilated cardiomyopathy	agrees	same	
+OMIM:604772	Ventricular tachycardia, catecholaminergic polymorphic, 1 (RYR2/CASQ2/TRDN)	Ventricular tachycardia, catecholaminergic polymorphic, 1, with or without atrial dysfunction and/or dilated cardiomyopathy	agrees	same	
+OMIM:604856	Relapsing polychondritis	Langerhans cell histiocytosis (Mondo)	other	another	
+OMIM:607014	Mucopolysaccharidosis, type I	Hurler syndrome	other	same	
+OMIM:607015	Mucopolysaccharidosis, MPS-I-H/S	Hurler-Scheie syndrome	agrees	same	
+OMIM:607208	Dravet syndrome	Epileptic encephalopathy, early infantile, 6 (Dravet syndrome)	other	same	the entry's name includes Dravet syndrome
+OMIM:607259	Spastic paraplegia 7, autosomal recessive (SPG7)	Spastic paraplegia 7, autosomal recessive	other	same	
+OMIM:607836	Vogt-Koyanagi-Harada disease	Autoimmune disease, susceptibility to, 1	other	same	broader entry (autoimmune disease susceptibility); counted as the same
+OMIM:607855	Merosin-deficient congenital muscular dystrophy	Muscular dystrophy, congenital, merosin deficient or partially deficient	agrees	same	
+OMIM:607941	Rheumatic heart disease	Atrial septal defect 2	unclear	another	
+OMIM:608033	Acute necrotizing encephalopathy type 1 (susceptibility to infection-induced acute encephalopathy 3, RANBP2)	Encephalopathy, acute, infection-induced, susceptibility to, 3	unclear	same	
+OMIM:608931	Congenital myasthenic syndrome, CHRNE-related	Myasthenic syndrome, congenital, 4C, associated with acetylcholine receptor deficiency	agrees	same	
+OMIM:609283	Mitochondrial myopathy with progressive external ophthalmoplegia (PEO)	Progressive external ophthalmoplegia with mitochondrial DNA deletions, autosomal dominant 2	unclear	same	
+OMIM:609583	Joubert syndrome with nephronophthisis (NPHP1-related)	Joubert syndrome 4	agrees	same	
+OMIM:610156	MORM syndrome (intellectual disability, truncal obesity, retinal dystrophy, micropenis; INPP5E)	Impaired intellectual development, truncal obesity, retinal dystrophy, and micropenis syndrome	agrees	same	
+OMIM:610536	Mandibulofacial dysostosis with microcephaly (Guion-Almeida type, EFTUD2)	Mandibulofacial dysostosis, Guion-Almeida type	agrees	same	
+OMIM:611040	Microphthalmia-retinitis pigmentosa-foveoschisis-optic disc drusen syndrome (MFRP, isolated microphthalmia 5)	Microphthalmia, isolated 5	agrees	same	
+OMIM:611093	Intellectual developmental disorder, autosomal recessive 7 (TUSC3)	Intellectual developmental disorder, autosomal recessive 7	other	same	
+OMIM:611521	Community-acquired pneumonia	Immunodeficiency 35	unclear	another	
+OMIM:612164	Developmental and epileptic encephalopathy 4 (STXBP1 encephalopathy)	Developmental and epileptic encephalopathy 4	agrees	same	
+OMIM:612164	Early infantile epileptic encephalopathy 4	Developmental and epileptic encephalopathy 4	agrees	same	
+OMIM:612289	Progeroid syndrome, Petty type	Fontaine progeroid syndrome	agrees	same	
+OMIM:613217	Congenital tufting enteropathy	Diarrhea 5, with tufting enteropathy, congenital	agrees	same	
+OMIM:613291	Lumbar spinal stenosis	Bile acid malabsorption, primary	unclear	another	
+OMIM:613308	Meningeal carcinomatosis	Diamond-Blackfan anemia 9	unclear	another	
+OMIM:613454	FOXG1 syndrome (congenital variant of Rett syndrome)	Rett syndrome, congenital variant	agrees	same	
+OMIM:613606	Parry-Romberg syndrome	Forsythe-Wakeling syndrome	other	another	
+OMIM:613641	Infective endocarditis	Charcot-marie-tooth disease, recessive intermediate B	unclear	another	
+OMIM:613980	Kimura disease	Atrial fibrillation, familial, 9	other	another	
+OMIM:614104	DYRK1A-related intellectual disability syndrome	Intellectual developmental disorder, autosomal dominant 7	agrees	same	
+OMIM:614255	KIF1A-related neurodevelopmental disorder	NESCAV syndrome	other	same	
+OMIM:614335	Arthrogryposis multiplex congenita, distal, type 2B1	Arthrogryposis, distal, type 1B	agrees	another	subtype differs (2B1 written, 1B in the entry)
+OMIM:614369	Arthrogryposis multiplex congenita, distal, type 2B	Peripheral neuropathy, myopathy, hoarseness, and hearing loss	other	another	
+OMIM:614431	Fetal alcohol syndrome	Ventricular septal defect 2	other	another	
+OMIM:614524	Arthrogryposis multiplex congenita, distal, type 2B	Fibrochondrogenesis 2	other	another	
+OMIM:614707	Riboflavin transporter deficiency neuronopathy 2	Brown-Vialetto-Van laere syndrome 2	agrees	same	
+OMIM:614750	Congenital myasthenic syndrome 12 (with tubular aggregates)	Myasthenic syndrome, congenital, 13, with tubular aggregates	other	another	subtype number differs (12 written, 13 in the entry)
+OMIM:614915	Arthrogryposis multiplex congenita, distal, type 2B	Lethal congenital contracture syndrome 4	other	another	
+OMIM:615007	Choledocholithiasis	Basal ganglia calcification, idiopathic, 4	unclear	another	
+OMIM:615122	Spinal muscular atrophy, lower extremity-predominant, 2 (SMA-LED2)	Lymphoproliferative syndrome 2	unclear	another	
+OMIM:615293	Pyoderma gangrenosum	Myofibromatosis, infantile 2	other	another	
+OMIM:615553	Autism spectrum disorder-epilepsy-arthrogryposis syndrome (PGM2-CDG / ORPHA:370943)	Arthrogryposis, impaired intellectual development, and seizures	agrees	same	
+OMIM:615763	Tubulin, beta, 2A (TUBB2A)-related complex cortical dysplasia with other brain malformations	Cortical dysplasia, complex, with other brain malformations 5	agrees	same	
+OMIM:616816	Severe hypotonia-psychomotor developmental delay-strabismus-cardiac septal defect syndrome (CCDC174)	Hypotonia, infantile, with psychomotor retardation	agrees	same	
+OMIM:617272	Neovascular glaucoma	Glaucoma 3, primary congenital, E	other	another	
+OMIM:617450	Jansen-de Vries syndrome (PPM1D)	Intellectual developmental disorder with gastrointestinal difficulties and high pain threshold	agrees	same	
+OMIM:617666	Fibromuscular dysplasia	Fraser syndrome 2	other	another	
+OMIM:618389	Adult-onset Still disease	Fetal akinesia deformation sequence 3	other	another	
+OMIM:619258	Non-obstructive azoospermia	Spermatogenic failure 53	unclear	same	
+OMIM:621254	Immunodeficiency 133 with ectodermal dysplasia (ITPR3)	Immunodeficiency 133 with ectodermal dysplasia with or without peripheral neuropathy	unclear	same	
+ORPHA:100086	Acute cholangitis	Gallbladder neuroendocrine tumor	unclear	another	
+ORPHA:1485	Ventricular septal defect with infective endocarditis	progressive pseudorheumatoid arthropathy of childhood (Mondo)	unclear	another	
+ORPHA:2282	Morphea	Dysmorphism-short stature-deafness-difference of sex development syndrome	other	another	
+ORPHA:3181	Congenital muscular torticollis	Sprengel deformity	unclear	another	
+ORPHA:498359	Necrobiosis lipoidica	Aquagenic palmoplantar keratoderma	other	another	
+ORPHA:720	Evans syndrome	Pili bifurcati	other	another	
+ORPHA:73263	Orbital apex syndrome due to invasive fungal sinusitis (mucormycosis)	Zygomycosis	agrees	same	
