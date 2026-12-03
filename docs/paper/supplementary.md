@@ -127,6 +127,7 @@ Each plan is a Markdown file in `docs/` of the repository, written in Chinese. T
 | `external_plan.md` | 56ef8c2, 2026-10-15 13:07 | v1.0 on HMS and RAMEDIS | v1.0 > fixed pipeline | failed (54 : 45) |
 | `casereports_plan.md` | 1c87c92, 2026-11-20 18:52; amended once before the final build, in three commits (71b190f 20:09, 8e99ed0 20:10, 2cea0e9 20:44; the last adds the confirming-test cut) | how the case-report set is built and cut | — | Methods (Cases); S3 |
 | `exam_plan.md` | draft 644abfe 19:55; final 5ed1379, 2026-11-20 20:46 | v1.1 on MyGene2 and CADA; v2 on the case reports | on each set, agent > model asked directly at first place; Holm over the sets tested (three claims) | held on all three (by identifier) |
+| `supplement_plan.md` | 645881f, 2026-12-03 18:40 | analyses added after the tests: other judges, v2 on MyGene2, a repeat of v1.1, identifier checks | — (no claim) | S13 |
 
 **The plan for the three tests, in English (summary of `exam_plan.md`, sections 1–6).** *Sets:* MyGene2 (146 patients with an OMIM diagnosis), the CADA test file (577 patients with an OMIM diagnosis), the case-report test side (at most 240 reports). No system had been run on them and no one had read their cases. *Systems:* v1.1 on MyGene2 and CADA, chosen by the rule of S2; v2 on the case reports; model `deepseek-flash`, reasoning off, temperature 0; code frozen for the duration of the tests. *Primary question, one per set:* does the main system rank the confirmed disease first more often than the same model asked directly on the same findings — two-sided exact sign test on the discordant cases, α = 0.05, Holm-corrected over the number of sets actually tested; a set not built for budget is reported as not tested. *Secondary questions, numbers and intervals only, no claims:* the top ten; against rank, then check and LIRICAL, and on the case reports against the one-way list v2 starts from; by number of findings (1–2, 3–5, 6–10, 11+) and, for CADA, by source; the two patient sets pooled; MyGene2 beside DeepRare's published figure; name-based judging with DeepRare's prompt (judge `deepseek-flash`); GPT-6.1 asked directly on MyGene2 only. *Scoring:* by identifier with Mondo identity; the primary question by identifier only. *Rules:* each system scored once on each set; cases lost to API failures asked again; a run with incomplete records or a failed leak audit void and repeated without reading its score; no change to a system after its test; every result reported, failures included. Analyses outside this list are marked as unplanned in the paper.
 
@@ -214,12 +215,53 @@ On HMS, judged by name, DeepRare was ahead of v1.0; with the model asked directl
 
 ## S12. Models and dates
 
-`deepseek-flash` was called through DeepSeek's API (api.deepseek.com) with reasoning mode off and temperature 0, for the runs reported here between 13 October and 21 November 2026; its training data are reported to end in mid-2025. GPT-6.1 (`openai/gpt-6.1-sol`), Claude Sonnet 5.5 (`anthropic/claude-sonnet-5.5`) and Gemini 4 (`google/gemini-4-argon`) were called through OpenRouter at temperature 0 and the lowest reasoning effort it offers (`minimal`; none of the three allowed reasoning to be switched off): in October 2026 on the held-out, temporal and HMS cases (HMS on 15–16 October) and, for GPT-6.1, on 21 November 2026 on MyGene2. Each run records the model, prompt version, code commit and knowledge release among its MLflow parameters.
+`deepseek-flash` was called through DeepSeek's API (api.deepseek.com) with reasoning mode off and temperature 0, for the runs reported here between 13 October and 21 November 2026 and, for the analyses added after the tests (S13), on 3 December 2026; its training data are reported to end in mid-2025. GPT-6.1 (`openai/gpt-6.1-sol`), Claude Sonnet 5.5 (`anthropic/claude-sonnet-5.5`) and Gemini 4 (`google/gemini-4-argon`) were called through OpenRouter at temperature 0 and the lowest reasoning effort it offers (`minimal`; none of the three allowed reasoning to be switched off): in October 2026 on the held-out, temporal and HMS cases (HMS on 15–16 October) and, for GPT-6.1, on 21 November 2026 on MyGene2. The two judges added after the tests, Claude Haiku 5.5 (`anthropic/claude-haiku-5.5`) and GPT-6-luna (`openai/gpt-6-luna`), were called through OpenRouter on 3 December 2026 at temperature 0 with reasoning off, the lowest setting both offer. Each run records the model, prompt version, code commit and knowledge release among its MLflow parameters.
 
 ## S13. Further secondary analyses not shown in the main text
+
+### Analyses added after the tests
+
+These follow a plan (`docs/supplement_plan.md`, in Chinese) committed in 645881f on 3 December 2026, before any of them was run. They complete items the plan of the three tests had dropped for budget, and answer questions the results raised. They change no prespecified claim; p-values are unadjusted.
+
+**Judges from other providers.** Every answer judged by name in the three tests was judged again by Claude Haiku 5.5 and GPT-6-luna (DeepRare's prompt, temperature 0, reasoning off; S12), and GPT-6.1's answers on MyGene2, not judged by name before, by all three judges. The judges agreed on whether the confirmed disease was named first in 96–99% of judgments, with Cohen's κ from 0.92 to 0.97 for every pair of judges on every set. Every conclusion drawn from the original judge held under each of the others (Table S13a).
+
+**Table S13a.** First place judged by name, under each judge and under the majority of the three (named first by at least two judges). Paired counts are the cases only the agent and only the other system solved (two-sided exact sign test, unadjusted).
+
+| set | judge | agent | model asked directly | agent : model | GPT-6.1 (agent : GPT-6.1) |
+|---|---|---|---|---|---|
+| MyGene2 (v1.1) | `deepseek-flash` | 54.1% | 13.7% | 66 : 7 (p < 0.001) | 60.3% (18 : 27, p = 0.23) |
+| | Claude Haiku 5.5 | 53.4% | 11.6% | 66 : 5 (p < 0.001) | 54.8% (25 : 27, p = 0.89) |
+| | GPT-6-luna | 54.1% | 14.4% | 66 : 8 (p < 0.001) | 58.2% (21 : 27, p = 0.47) |
+| | majority of three | 52.7% | 11.6% | 65 : 5 (p < 0.001) | 58.2% (21 : 29, p = 0.32) |
+| CADA test (v1.1) | `deepseek-flash` | 24.8% | 18.7% | 75 : 40 (p = 0.001) | |
+| | Claude Haiku 5.5 | 24.1% | 18.5% | 70 : 38 (p = 0.003) | |
+| | GPT-6-luna | 25.0% | 18.9% | 75 : 40 (p = 0.001) | |
+| | majority of three | 24.4% | 18.7% | 71 : 38 (p = 0.002) | |
+| Case reports (v2) | `deepseek-flash` | 21.7% | 18.3% | 18 : 10 (p = 0.18) | |
+| | Claude Haiku 5.5 | 20.4% | 17.9% | 16 : 10 (p = 0.33) | |
+| | GPT-6-luna | 21.2% | 17.5% | 19 : 10 (p = 0.14) | |
+| | majority of three | 21.2% | 17.9% | 17 : 9 (p = 0.17) | |
+
+**v2 on MyGene2, and a repeat of v1.1.** On 3 December 2026, v2 was run once on MyGene2 with the code of the tests (2cea0e9; `src/` unchanged since), and v1.1 a second time; the first run of v1.1 (21 November) remains the reported result. Neither run lost a case to API failures, and both passed the leak audit. v2 solved 53.4% (95% CI 45.3–61.3) at first place and 78.1% in the top ten: against the model asked directly 69 : 2 (p < 0.001), against v1.1 9 : 7 (p = 0.80) and against GPT-6.1 asked directly 21 : 23 (p = 0.88); judged by name, by the majority of the three judges, 54.1%, against the model 65 : 3 and against GPT-6.1 21 : 27 (p = 0.47). The repeat of v1.1 solved 56.2% at first place (reported run 52.1%) and 74.0% in the top ten (74.0%). At first place both runs solved 74 patients, only the reported run 2, only the repeat 8 and neither 62 (same verdict for 93.2%; p = 0.11); in the top ten 104, 4, 4 and 34 (94.5%). The two runs named the same disease first for 117 patients (80.1%) and shared on average 8.0 of their ten diseases. Against the model asked directly the repeat was 74 : 3. The runs were 12 days apart under the same model name; whether the provider changed the model in between cannot be told from the records. Per-case outcomes are in `docs/supplement_mygene2_hits.tsv`.
+
+**Does an identifier name the disease written beside it?** Without model calls, each answer's identifier was looked up in the knowledge base with Orphanet merged in, unmasked, and the disease name written beside it was matched by the agent's name matcher (WRatio at least 90, five closest names): the two *agree* when the name finds that disease; the identifier names *another disease* when the name finds only others; it is *absent* when the knowledge base does not contain it; the rest are *unclear*. The matcher can miss a synonym (unclear) or take a similar name for another disease, so single shares are approximate; the same matcher was applied to every system.
+
+**Table S13b.** First answers, by whether the identifier names the disease written beside it (cases with an answer).
+
+| set | system | answers | agree | another disease | absent | unclear | another disease or absent |
+|---|---|---|---|---|---|---|---|
+| MyGene2 | model asked directly | 146 | 99 (67.8%) | 42 | 2 | 3 | 44 (30.1%) |
+| | GPT-6.1 asked directly | 146 | 122 (83.6%) | 13 | 1 | 10 | 14 (9.6%) |
+| | agent (v1.1) | 146 | 140 (95.9%) | 1 | 0 | 5 | 1 (0.7%) |
+| CADA test | model asked directly | 577 | 460 (79.7%) | 60 | 7 | 50 | 67 (11.6%) |
+| | agent (v1.1) | 573 | 555 (96.9%) | 8 | 1 | 9 | 9 (1.6%) |
+| Case reports | model asked directly | 240 | 139 (57.9%) | 36 | 32 | 33 | 68 (28.3%) |
+| | agent (v2) | 238 | 222 (93.3%) | 4 | 1 | 11 | 5 (2.1%) |
+
+Over all ten answers, another disease or absent: model asked directly 24.0%, 14.6% and 24.3%; GPT-6.1 19.0%; the agent 3.0%, 2.7% and 3.0%. Per-answer classes are in `docs/identifier_check.tsv.gz`.
 
 - **Top ten, agent against its model asked directly** (planned for the three later tests; for the held-out, HMS and RAMEDIS sets computed afterwards; first-place results in the main text): held-out cases 304 : 27; HMS 6 : 9; RAMEDIS 31 : 94; MyGene2 64 : 7; CADA 88 : 36; case reports 59 : 3.
 - **Held-out cases by year of publication** (`heldout_plan.md`, exploratory): accuracy fell for newer papers for every system, including the phenotype similarity without a model (on answerable cases, from 26.5% at first place for papers up to and including 2010 to 7.3% for papers from 2024 onward); v1.0's lead over the fixed pipeline was 3.6–7.5 points in every period.
 - **Memory, on the temporal set** (`temporal_plan.md`, exploratory): taking rank, then check as the reference, v1.0 led it by 10.5 points on the 819 held-out cases published before June 2025 and by 8.5 on the 47 temporal cases; the model asked directly was 18.2 and 6.4 points below it. The agent's lead shrank by two points; with 47 cases this is weak evidence.
 - **Frontier models against LIRICAL** on the fixed 200 held-out cases: none of the three differed significantly from LIRICAL (p from 0.23 to 0.89).
-- **Not run, for budget** (stated in the plans): the frontier models on the 200 RAMEDIS cases; on the three later tests, v2 on the patient sets, v1.1 on the case reports, Claude Sonnet 5.5 and Gemini 4, GPT-6.1 beyond MyGene2, and judges from other providers.
+- **Not run, for budget** (stated in the plans): the frontier models on the 200 RAMEDIS cases; on the three later tests, v2 on CADA, v1.1 on the case reports (whose 141 diagnoses without an OMIM entry its knowledge does not contain), Claude Sonnet 5.5 and Gemini 4, and GPT-6.1 beyond MyGene2. v2 on MyGene2 and judges from other providers were run after the tests (above).

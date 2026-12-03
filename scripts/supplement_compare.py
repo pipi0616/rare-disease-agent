@@ -71,7 +71,7 @@ def main() -> None:
     from raredx.config import settings
     from raredx.evals.harness import Harness, candidates_of
 
-    knowledge = cli._knowledge(settings.data_dir, settings.evals_dir, orphanet=False)
+    knowledge = cli._knowledge(settings.evals_dir, settings.data_dir, orphanet=False)
 
     def answers(uri: str, run_id: str) -> dict[str, list[str]]:
         os.environ["MLFLOW_TRACKING_URI"] = uri

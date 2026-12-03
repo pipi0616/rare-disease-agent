@@ -351,18 +351,20 @@ def restructure(body: str) -> str:
         "## Discussion\n\n### Principal Results\n\n"
         + opening
         + "\n\n"
+        + pick("The gain holds")
+        + "\n\n"
         + pick("Tools and model")
         + "\n\n"
-        + pick("Retrieving the right entry")
+        + pick("The agent's identifiers")
         + "\n\n"
-        + pick("Memorisation")
-        + "\n\n"
-        + pick("Frontier models")
+        + pick("The case reports rule out")
         + "\n\n"
         + "### Comparison With Prior Work\n\n"
         + pick("Benchmark leakage")
         + "\n\n"
         + pick("External tests")
+        + "\n\n"
+        + pick("In context")
         + "\n\n"
         + prior
         + "\n\n### Limitations\n\n"
@@ -564,7 +566,7 @@ What we believe is useful to your readers:
 
 1. **The size of the leak, for everything an agent reads.** Hiding each test case's own source paper from everything the agent's tools read, similar patients included, halves the first-place accuracy of LIRICAL, a published and maintained tool, on 840 held-out published cases (63.2% to 30.1%), a fall of the size a recent preprint reported for the same tool on another sample of the same corpus.
 2. **External tests catch what held-out tests miss.** The agent's first version passed its held-out test and then lost to its own model on a clinic's and a registry's patients; its traces showed a ranking blind to prevalence. Of 12 prespecified primary claims, 9 held and 3 failed, and all are reported.
-3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%). We report where the lead is not established: on the case reports when judged by disease name, and for the 205 patients of CADA's collaborators' cohorts; and GPT-6.1 asked directly on MyGene2 was not significantly different from the agent (54.8% vs 52.1%; a deficit of up to 12 points is not excluded).
+3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about US $0.01 per case. Judged by disease name by 3 judges from 3 providers, the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
 
 The manuscript is original, has not been published, and is not under consideration elsewhere; it has not been posted as a preprint. It does not overlap with other published or submitted work by the authors. All authors have approved the manuscript and meet the criteria for authorship. Only public, deidentified data were used; the study involved no human participants and was not submitted for ethics review.
 
@@ -1497,7 +1499,7 @@ What we believe is useful to your readers:
 
 1. **The size of the leak, for everything an agent reads.** Hiding each test case's own source paper from everything the agent's tools read, similar patients included, halves the first-place accuracy of LIRICAL, a published and maintained tool, on 840 held-out published cases (63.2% to 30.1%), a fall of the size a recent preprint reported for the same tool on another sample of the same corpus.
 2. **External tests catch what held-out tests miss.** The agent's first version passed its held-out test and then lost to its own model on a clinic's and a registry's patients; its traces showed a ranking blind to prevalence. Of twelve prespecified primary claims, nine held and three failed, and all are reported.
-3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%). We report where the lead is not established: on the case reports when judged by disease name, and for the 205 patients of CADA's collaborators' cohorts; and GPT-6.1 asked directly on MyGene2 was not significantly different from the agent (54.8% vs 52.1%; a deficit of up to 12 points is not excluded).
+3. **Three prespecified tests on cases never used in development.** Scored by identifier, two revisions of the agent (v1.1 on the patient sets, v2 on the case reports) ranked the confirmed disease first more often than their own model asked directly on 146 MyGene2 patients (52.1% vs 7.5%), 577 CADA cases (23.6% vs 14.7%) and 240 case reports published after the model's training cutoff (19.6% vs 8.8%), at about one US cent per case. Judged by disease name by three judges from three providers, the lead held on both patient sets; on the case reports it lay mostly in retrieving the correct identifier, a decomposition we report in full. On MyGene2 the agent was not significantly different from GPT-6.1 asked directly (52.1% vs 54.8%).
 
 The manuscript is original, has not been published, and is not under consideration elsewhere; it has not been posted as a preprint. It does not overlap with other published or submitted work by the authors. All authors have approved the manuscript and meet the criteria for authorship. Only public, de-identified data were used; the study involved no human participants and was not submitted for ethics review.
 

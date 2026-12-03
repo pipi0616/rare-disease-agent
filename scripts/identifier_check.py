@@ -8,8 +8,8 @@ the merged knowledge (OMIM and Orphanet), unmasked:
   other      the written name finds only other diseases at WRatio >= 90
   unclear    the written name finds nothing at WRatio >= 90
 
-Writes docs/identifier_check.tsv (one row per answer) and prints the shares, at first
-place and over all answers."""
+Writes docs/identifier_check.tsv (one row per answer; kept in git gzipped, .tsv.gz)
+and prints the shares, at first place and over all answers."""
 
 import csv
 import sys

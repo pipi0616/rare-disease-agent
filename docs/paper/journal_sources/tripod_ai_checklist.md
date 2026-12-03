@@ -15,7 +15,7 @@ Completed TRIPOD+AI checklist (Collins GS, Moons KGM, Dhiman P, et al. BMJ 2024;
 | | 6c | Treatments | Not applicable. |
 | Data preparation | 7 | Pre-processing and quality checking | Findings as HPO terms; findings recorded as absent withheld (Task and scoring); case-report text cut before the diagnosis and read into HPO terms by the note reader, with an audit of 30 development-side reports (Cases; {S}, S3, S5). |
 | Outcome | 8a | Definition of the outcome; how and when assessed | Methods, Task and scoring: the confirmed diagnosis within the first k answers (k = 1, 3, 5, 10), matched by identifier, including exact Mondo mappings; also judged by name. |
-| | 8b | Qualifications of outcome assessors if subjective | Identifier scoring is automatic. Name judging used a language model (`deepseek-flash`), not a clinician (Discussion, Limitations). |
+| | 8b | Qualifications of outcome assessors if subjective | Identifier scoring is automatic. Name judging used language models, not clinicians: `deepseek-flash` and, after the tests, Claude Haiku 5.5 and GPT-6-luna from two other providers, whose agreement is reported ({S}, S13; Discussion, Limitations). |
 | | 8c | Blinding of outcome assessment | Systems are not given the diagnosis, though in an audit of 30 development-side case reports it remained readable in 3 (Cases; Discussion, Limitations); scoring against the recorded diagnosis is automatic; each case's known source paper is masked from the tools (Knowledge and masking). |
 | Predictors | 9a | Choice of initial predictors | Not applicable: no predictors were selected or fitted. |
 | | 9b | Definition of predictors | The case's HPO terms recorded as present, and sex where recorded (Task and scoring). |
@@ -36,7 +36,7 @@ Completed TRIPOD+AI checklist (Collins GS, Moons KGM, Dhiman P, et al. BMJ 2024;
 | Ethical approval | 17 | Ethics committee approval or waiver | Not applicable: only public, de-identified data were used and the study was not submitted for ethics review ({DECL}). |
 | Open science | 18a | Funding | No specific funding ({DECL}). |
 | | 18b | Conflicts of interest | None ({DECL}). |
-| | 18c | Protocol | Each test's plan was committed to the project repository before its run ({S}, S7). |
+| | 18c | Protocol | Each test's plan was committed to the project repository before its run ({S}, S7); the analyses added after the tests followed a further plan committed before any of them was run ({S}, S13). |
 | | 18d | Registration | Not registered in a study registry; the plans are timed by git commits ({S}, S7). |
 | | 18e | Data sharing | Data availability statement ({DECL}); every data set is public and pinned by version. |
 | | 18f | Code sharing | Project repository ({DECL}). |
@@ -46,7 +46,7 @@ Completed TRIPOD+AI checklist (Collins GS, Moons KGM, Dhiman P, et al. BMJ 2024;
 | | 20c | Comparison with the development data | Not compared formally; the share of relatively common diseases in the held-out set (42 of 840) and the number of findings per set are reported (Cases; Results; {S}, S10). |
 | Model development | 21 | Numbers of participants in each analysis | Table 1; Results; tables. |
 | Model specification | 22 | Details of the full model to allow predictions in new individuals | Code, prompts and tool definitions in the project repository and {S}, S4; the agent calls the publicly available `deepseek-flash` API. |
-| Model performance | 23a | Performance estimates with confidence intervals, including subgroups | Results; tables and figures; CADA by cohort; by number of findings ({S}, S10). |
+| Model performance | 23a | Performance estimates with confidence intervals, including subgroups | Results; tables and figures; CADA by cohort; by number of findings ({S}, S10); a repeat run and other judges ({S}, S13). |
 | | 23b | Heterogeneity across clusters | CADA by source cohort (descriptive). |
 | Model updating | 24 | Results of model updating | Results, Prespecified tests of the revised agent. |
 | Interpretation | 25 | Overall interpretation | Discussion. |
