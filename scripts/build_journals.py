@@ -51,10 +51,10 @@ BUILD_COMMIT = _build_commit()
 
 AUTHORS: list[dict[str, Any]] = [
     {
-        "name": "Shaopei Ye",
+        "name": "Peng Chen",
         "aff": [1],
-        "email": "shaopeiye55@gmail.com",
-        "orcid": "0009-0006-3598-0469",
+        "email": "cpeng960@gmail.com",
+        "orcid": "0009-0001-1105-6638",
     },
     {
         "name": "Lan Wang",
@@ -63,19 +63,21 @@ AUTHORS: list[dict[str, Any]] = [
         "orcid": None,
     },  # e-mail kept out of the repository
     {
-        "name": "Peng Chen",
+        "name": "Shaopei Ye",
         "aff": [3],
-        "email": "cpeng960@gmail.com",
-        "orcid": "0009-0001-1105-6638",
+        "email": "shaopeiye55@gmail.com",
+        "orcid": "0009-0006-3598-0469",
     },
 ]
 AFFILIATIONS = {
-    1: "Faculty of Biology, Universitat de Barcelona, Barcelona, Spain",
+    1: "Department of Otorhinolaryngology, The Second People's Hospital of Meishan, No. 288 Dongpo Avenue South Section 4, Dongpo District, Meishan 620020, Sichuan Province, China",
     2: "Department of Otorhinolaryngology Head and Neck Surgery, Chengdu Fifth People's Hospital, Chengdu, Sichuan, China",
-    3: "Department of Otorhinolaryngology, The Second People's Hospital of Meishan, No. 288 Dongpo Avenue South Section 4, Dongpo District, Meishan 620020, Sichuan Province, China",
+    3: "Faculty of Biology, Universitat de Barcelona, Barcelona, Spain",
 }
-CORRESPONDING = 2  # index into AUTHORS: Peng Chen
-EQUAL_FIRST = (0, 1)  # Shaopei Ye and Lan Wang contributed equally (co-first authors)
+CORRESPONDING = 2  # index into AUTHORS: Shaopei Ye
+EQUAL_FIRST: tuple[
+    int, ...
+] = ()  # authors who contributed equally (co-first); none since 2026-12-10
 
 JOURNALS: list[dict[str, str]] = [
     {
@@ -423,12 +425,13 @@ def title_page() -> str:
         names.append(f"{a['name']}^{sup}^")
     lines = [", ".join(names), ""]
     lines += [f"^{k}^ {v}" for k, v in AFFILIATIONS.items()] + [""]
-    lines.append(
-        "† "
-        + " and ".join(AUTHORS[k]["name"] for k in EQUAL_FIRST)
-        + " contributed equally to this work and are co-first authors."
-    )
-    lines.append("")
+    if EQUAL_FIRST:
+        lines.append(
+            "† "
+            + " and ".join(AUTHORS[k]["name"] for k in EQUAL_FIRST)
+            + " contributed equally to this work and are co-first authors."
+        )
+        lines.append("")
     c = AUTHORS[CORRESPONDING]
     lines.append(
         f"\\* Corresponding author: {c['name']}, {AFFILIATIONS[c['aff'][0]]}; email: {c['email']}"
@@ -676,9 +679,9 @@ def checklist(j: dict[str, str]) -> str:
 
 ## 一、必须由你确认的内容（稿子里已按默认写好，不对就告诉我改）
 
-1. **作者**（2026-11-23 按你的要求）：Shaopei Ye、Lan Wang 共同第一作者（叶排第一），Peng Chen 通讯作者。投稿时在系统里把陈鹏设为 corresponding author，期刊来信会发到他的邮箱 cpeng960@gmail.com；可以由你代投，但要和他说好。
+1. **作者**（2026-12-10 按你的要求改）：顺序 Peng Chen、Lan Wang、Shaopei Ye；陈鹏第一作者（不设共同第一），叶通讯作者。投稿时在系统里把叶设为 corresponding author，期刊来信会发到 shaopeiye55@gmail.com。
 2. **作者贡献**（2026-11-26 按你的要求）：王兰加了数据收集（Investigation: data collection；Data curation）。三位再确认一遍全文。
-3. **单位**：叶：Faculty of Biology, Universitat de Barcelona；王兰：成都市第五人民医院耳鼻咽喉头颈外科；陈鹏：眉山市第二人民医院耳鼻喉科（都照上一篇写的）。
+3. **单位**：陈鹏：眉山市第二人民医院耳鼻喉科；王兰：成都市第五人民医院耳鼻咽喉头颈外科；叶：Faculty of Biology, Universitat de Barcelona（都照上一篇写的）。
 4. **王兰的 ORCID**：JMIR 要求所有作者在录用时都有 ORCID。王兰还没有，要她在 orcid.org 免费注册一个。
 5. **作者贡献（CRediT）全文**：稿子里是参照上一篇写的初稿，请三位确认。
 6. **基金**：写的是"没有专门资助"。有的话告诉我。
@@ -690,7 +693,7 @@ def checklist(j: dict[str, str]) -> str:
 
 ## 二、投稿前必须完成的
 
-1. **把代码仓库推送到 GitHub 并公开**（稿子里写了仓库地址和"方案提交记录可查"）。要推送的包括分支 `feat/casereport-exam` 和本机标签 `plan/*`、`v1.0`。要我推送就说一声。
+1. **合并 PR #33 到 main**（稿子里写了仓库地址和"方案提交记录可查"）：分支和标签 2026-12-04 已推送，但仓库首页显示的是 main，合并后审稿人才看得到论文的代码和方案。合并时选 "Create a merge commit"，不要 squash。
 2. **生成式 AI 声明**：投稿系统里有一道专门的 AI 使用问题，按 Multimedia Appendix 3 的内容回答。JMIR 的规定是"建议/要求"把与 AI 的对话记录作为附件；这次的对话量很大，附件里写了"可应编辑要求提供"。编辑如果要，我可以把会话记录整理导出。
 3. **推荐审稿人**（可选）：可以从参考文献作者里挑与你们没有合作关系的人，例如 PhEval 的作者（Jacobsen JOB，伦敦玛丽女王大学）、RareBench 的作者（Chen T，清华大学）、Phen2Disease 的作者（Zhu S，复旦大学）。邮箱要从他们最近论文的通讯信息里查。
 4. 投稿信里的 [Date] 改成投稿当天日期。
@@ -1288,13 +1291,13 @@ def statements(fmt: dict[str, Any]) -> str:
 
 **Code availability** All code — the agent and its tools, the evaluation harness, the masking and leak audit, and the statistical and figure scripts — is in the project repository ({REPO_URL}).
 
-**Author contributions** Shaopei Ye and Lan Wang contributed equally to this work and are co-first authors. {CREDIT}
+**Author contributions** {CREDIT}
 """
     s3 = fmt["supp"].format(n=3)
     orcid = "; ".join(f"{a['name']} https://orcid.org/{a['orcid']}" for a in AUTHORS if a["orcid"])
     return f"""## Statements
 
-**Contributors** SY and LW contributed equally to this work and are co-first authors. {CREDIT} PC is the guarantor. An AI assistant (Claude, Anthropic) was used to write software, run the analyses and draft and edit the text under the authors' direction, as described in the Methods and {s3}; the authors reviewed its output and take full responsibility for the content.
+**Contributors** {CREDIT} SY is the guarantor. An AI assistant (Claude, Anthropic) was used to write software, run the analyses and draft and edit the text under the authors' direction, as described in the Methods and {s3}; the authors reviewed its output and take full responsibility for the content.
 
 **Funding** The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.
 
@@ -1560,12 +1563,12 @@ def readme_other(fmt: dict[str, Any], facts: dict[str, Any], figs: list[str]) ->
 
 
 def checklist_other(fmt: dict[str, Any], facts: dict[str, Any]) -> str:
-    common = f"""1. **作者**：Shaopei Ye、Lan Wang 共同第一作者（叶排第一），Peng Chen 通讯作者。投稿时在系统里把陈鹏设为 corresponding author，期刊来信会发到 cpeng960@gmail.com。
+    common = f"""1. **作者**（2026-12-10 改）：顺序 Peng Chen、Lan Wang、Shaopei Ye；陈鹏第一作者（不设共同第一），叶通讯作者。投稿时在系统里把叶设为 corresponding author，期刊来信会发到 shaopeiye55@gmail.com。
 2. **作者贡献**（2026-11-26 按你的要求）：王兰加了数据收集（Investigation: data collection；Data curation）。投稿时系统里也要按这个填。王兰的邮箱没有写进仓库（仓库是公开的），投稿系统要填作者邮箱时请手动填。
 3. **王兰的 ORCID**：还没有，建议在 orcid.org 免费注册一个。
 4. **基金**写"没有专门资助"，**利益冲突**写"无"，**伦理**写"只用公开、去标识的数据，没有申请伦理审查"。不对就告诉我。
 5. **投稿信里的声明**："没有发过预印本""和作者其他论文没有重叠"。不对就告诉我。
-6. **把代码仓库推送到 GitHub 并公开**：稿子里写了仓库地址 {REPO_URL}。要我推送就说一声（含本机标签 `plan/*`、`v1.0`）。
+6. **合并 PR #33 到 main**：稿子里写了仓库地址 {REPO_URL}，首页显示的是 main。分支和标签 2026-12-04 已推送，合并后审稿人才看得到论文的代码和方案；合并时选 "Create a merge commit"，不要 squash。
 7. 投稿信里的 [Date] 改成投稿当天日期。
 8. **一次只投一本**：三本不能同时投，被拒后再投下一本。"""
     if fmt["key"] == "joms":
@@ -1606,7 +1609,7 @@ def checklist_other(fmt: dict[str, Any], facts: dict[str, Any]) -> str:
 ## 一、要你确认的
 
 {common}
-9. **Guarantor（对全文负责的作者）**：BMJ 要求写一位，现在写的是 Peng Chen。不对就告诉我。
+9. **Guarantor（对全文负责的作者）**：BMJ 要求写一位，现在写的是 Shaopei Ye（通讯作者，2026-12-10 你定的）。
 10. **投稿人必须有 ORCID**（BMJ 强制）：叶和陈鹏都有，用其中一人的账号投。
 11. **被拒后是否同意转投 BMJ 其他期刊**（如 BMJ Open）：投稿信里写的是"同意"。
 
