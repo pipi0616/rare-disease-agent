@@ -255,6 +255,8 @@ latest_only = true
 # mygene2_5.7.22.txt) of doi:10.7910/DVN/TZTPFL, version 3; the id is its only stable URL,
 # and so the version here.
 # Tested on once, never developed on.
+# An unchanged copy of the file (CC0 1.0) is kept in evals/sources/mygene2/, for when Dataverse
+# cannot be reached.
 [mygene2]
 version = "6689035"
 url = "https://dataverse.harvard.edu/api/access/datafile/"
